@@ -1,7 +1,7 @@
 # Compressive-Strength-Predictor
 # 🏗️ Concrete Compressive Strength Predictor
 
-![App Interface](image_ee9279.png)
+
 
 A machine learning application that predicts the compressive strength of concrete based on its ingredients and age. This project features a custom-built machine learning pipeline and a real-time interactive Graphical User Interface (GUI).
 
